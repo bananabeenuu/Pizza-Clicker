@@ -1,2 +1,2 @@
 # Pizza-Clicker
-A simple clicker-style game where you click to earn pizzas.
+A simple clicker-style game created using JavaFX where you click to earn pizzas.
